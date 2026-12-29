@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.9.2] — 2026-12-29
+
+### Security
+
+- `golang.org/x/net` 0.64.0, which fixes CVE-2026-97044 (denial of service via
+  unrestricted DNS label length). briefd itself only uses the module's HTML
+  parser.
+
+### Changed
+
+- Routine dependency updates, including go-git 5.19.5, the MCP Go SDK 1.9.1
+  and go-sqlite3 0.39.0.
+
 ## [0.9.1] — 2026-11-18
 
 ### Added
@@ -441,7 +454,8 @@ First release: everything below.
 - Project skeleton: Go module, `briefd version` command, Makefile, lint config,
   CI, ADR-0001 (core architecture) and ADR-0002 (SQLite driver, vector search).
 
-[Unreleased]: https://github.com/ismailperim/briefd/compare/v0.9.1...HEAD
+[Unreleased]: https://github.com/ismailperim/briefd/compare/v0.9.2...HEAD
+[0.9.2]: https://github.com/ismailperim/briefd/compare/v0.9.1...v0.9.2
 [0.9.1]: https://github.com/ismailperim/briefd/compare/v0.9.0...v0.9.1
 [0.9.0]: https://github.com/ismailperim/briefd/compare/v0.8.1...v0.9.0
 [0.8.1]: https://github.com/ismailperim/briefd/compare/v0.8.0...v0.8.1
